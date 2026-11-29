@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pet Rescue Bakery</string>
+    <string name="title_activity_main">Pet Rescue Bakery</string>
+    <string name="package_name">com.gkitpro.petrescuebakery</string>
+    <string name="custom_url_scheme">com.gkitpro.petrescuebakery</string>
+</resources>
